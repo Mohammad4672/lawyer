@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>قضية سرقة قلب محمد ⚖️💖</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Cairo:wght@300;400;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+height:100vh;
+overflow:hidden;
+font-family:'Cairo',sans-serif;
+background:
+linear-gradient(rgba(8,8,8,.82),rgba(8,8,8,.9)),
+url('https://images.unsplash.com/photo-1521791136064-7986c2920216?q=80&w=1974&auto=format&fit=crop');
+
+background-size:cover;
+background-position:center;
+display:flex;
+justify-content:center;
+align-items:center;
+color:#f6e7c8;
+}
+
+.overlay{
+position:absolute;
+width:100%;
+height:100%;
+overflow:hidden;
+}
+
+.light{
+position:absolute;
+width:2px;
+height:120px;
+background:linear-gradient(transparent,#d8b06d,transparent);
+animation:fall linear infinite;
+opacity:.15;
+}
+
+@keyframes fall{
+0%{
+transform:translateY(-120px);
+}
+100%{
+transform:translateY(110vh);
+}
+}
+
+.card{
+position:relative;
+width:90%;
+max-width:440px;
+padding:35px 28px;
+border-radius:30px;
+background:rgba(15,15,15,.72);
+backdrop-filter:blur(14px);
+border:1px solid rgba(255,215,140,.15);
+box-shadow:
+0 0 40px rgba(0,0,0,.8),
+0 0 30px rgba(255,215,140,.08);
+text-align:center;
+animation:show 1.2s ease;
+}
+
+@keyframes show{
+from{
+opacity:0;
+transform:translateY(25px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+.icon{
+font-size:55px;
+margin-bottom:10px;
+}
+
+.title{
+font-family:'Cinzel',serif;
+font-size:30px;
+letter-spacing:3px;
+color:#f8d89d;
+margin-bottom:8px;
+}
+
+.subtitle{
+font-size:14px;
+opacity:.7;
+margin-bottom:25px;
+}
+
+.case-box{
+padding:24px;
+border-radius:24px;
+background:rgba(255,255,255,.03);
+border:1px solid rgba(255,215,140,.08);
+line-height:2.1;
+font-size:18px;
+}
+
+.highlight{
+color:#ffd98d;
+font-weight:bold;
+}
+
+.btn{
+margin-top:24px;
+padding:14px 32px;
+border:none;
+border-radius:50px;
+cursor:pointer;
+font-size:15px;
+font-weight:bold;
+background:linear-gradient(45deg,#d4a762,#ffe0a3);
+color:#111;
+transition:.3s;
+box-shadow:0 0 20px rgba(255,215,140,.15);
+}
+
+.btn:hover{
+transform:scale(1.05);
+}
+
+.secret{
+display:none;
+margin-top:22px;
+padding:20px;
+border-radius:22px;
+background:rgba(255,215,140,.05);
+border:1px solid rgba(255,215,140,.12);
+line-height:2;
+animation:fade .8s ease;
+}
+
+@keyframes fade{
+from{
+opacity:0;
+transform:scale(.9);
+}
+to{
+opacity:1;
+transform:scale(1);
+}
+}
+
+.footer{
+margin-top:22px;
+font-size:12px;
+opacity:.45;
+letter-spacing:2px;
+}
+
+.heart{
+position:absolute;
+font-size:18px;
+opacity:.18;
+animation:float 10s linear infinite;
+}
+
+@keyframes float{
+0%{
+transform:translateY(100vh) rotate(0deg);
+}
+100%{
+transform:translateY(-120vh) rotate(360deg);
+}
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="overlay" id="overlay"></div>
+
+<div class="card">
+
+<div class="icon">⚖️💖</div>
+
+<div class="title">
+RUBA CASE
+</div>
+
+<div class="subtitle">
+القضية رقم #143 — سرقة قلب محمد
+</div>
+
+<div class="case-box">
+
+بعد تحقيقات طويلة...  
+والتدقيق بكل الأدلة الموجودة 📂
+
+تم إثبات إنو  
+<span class="highlight">Ruba</span>  
+قامت بسرقة قلب  
+<span class="highlight">Mohamad</span> 💘
+
+والمتهمـة للأسف...  
+ما حاولت حتى تنكر التهمة 😔✨
+
+بل على العكس...  
+كل يوم كانت تزيد التعلّق أكتر.
+</div>
+
+<button class="btn" onclick="openSecret()">
+إظهار الحكم النهائي ⚖️
+</button>
+
+<div class="secret" id="secret">
+حكمت المحكمة بما يلي:
+
+تبقى رُبى  
+أجمل صدفة بحياة محمد 🤍
+
+ويُمنع عليها  
+ترجع القلب المسروق نهائيًا 💖
+</div>
+
+<div class="footer">
+CONFIDENTIAL LOVE FILE
+</div>
+
+</div>
+
+<audio autoplay loop>
+<source src="music.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+
+function openSecret(){
+document.getElementById("secret").style.display="block";
+}
+
+for(let i=0;i<18;i++){
+
+let light=document.createElement("div");
+light.className="light";
+
+light.style.left=Math.random()*100+"%";
+light.style.animationDuration=(Math.random()*5+5)+"s";
+
+document.querySelector(".overlay").appendChild(light);
+
+}
+
+for(let i=0;i<15;i++){
+
+let heart=document.createElement("div");
+
+heart.className="heart";
+heart.innerHTML="💖";
+
+heart.style.left=Math.random()*100+"%";
+heart.style.animationDuration=(Math.random()*8+6)+"s";
+heart.style.fontSize=(Math.random()*20+15)+"px";
+
+document.body.appendChild(heart);
+
+}
+
+</script>
+
+</body>
+</html>
